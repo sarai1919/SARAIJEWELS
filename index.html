@@ -1,0 +1,237 @@
+<!-- SARAI LABRADA -->
+<!-- Programcaión y arquitectura web-->
+<!-- Entregable 4 y 5 -->
+<!-- ----------------------------------------------------------------- -->
+                   <!-- Entregable 4-->
+<!-- ----------------------------------------------------------------- -->
+                <!-- 4 de diciembre 2026-->
+<!-- ----------------------------------------------------------------- -->
+ <!DOCTYPE html>
+<html>
+<head>
+    <!-- META DATOS-->
+  <meta charset="UTF-8">
+  <meta name="description" content="Desarrollo web para vender joyería">
+  <meta name="author" content="Sarai Labrada">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+<title>Sarahi-jewels</title>
+
+<!--=============== ENLACES PARA TIPO DE LETRA  ===============-->
+
+
+<!--===============ENLACES PARA EL ESTILO DE LOS ICONOS==============-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"> 
+
+<!--=============== ENLACES PARA ESTILOS  ===============-->
+<Link rel="stylesheet" href="css/style.css">
+
+</head>
+<!--=============== INICIO DEL BODY ===============-->
+<!-- ENCABEZADO Y BARRA DDE NAVEGACION-->
+  <header class="site-header" id="inicio-Sarahi-jewels">
+   <!-- Aqui va el logo de la empresa -->
+<div class="container header-Sarahi-jewels">
+      <a href="#inicio" class="logo-joyas">
+        <img src="img/logo.png" alt="Logo de Sarahi-jewels" >
+      </a>
+
+<!-- Aquí van las opciones de navegación -->
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a class="main-nav__link" href="#inicio">Inicio</a>
+      <a class="main-nav__link" href="joyería">joyería</a>
+      <a class="main-nav__link" href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- MODAL para pantallas pequeñas -->
+    <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
+      <span class="menu-toggle__line"></span>
+      <span class="menu-toggle__line"></span>
+    </button>
+</div>
+</header>
+
+
+<!-- Menú desplegable móvil. para el modal. -->
+  <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
+    <a href="#inicio">Inicio</a>
+    <a href="joyería">joyería</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+<!-- =======================SECCIÓN PRINCIPAL=======================-->
+<!-- hero: tienda online de joyeria -->
+<main>
+      <section class="intro" aria-labelledby="intro-title" id="inicio">
+      <h1 class="intro-title" id="intro-title">BRILLA<br><span>SIEMPRE</span></h1>
+      <p class="intro-description">Descubre piezas que inspiran</p>
+    </section>
+
+    <!-- sección del hero: video y las dos imágenes-->
+    <!-- Aquí va el video y las dos imágenes-->
+     <!--  IMAGEN 1-->
+        <section class="gallery" id="galeria" aria-label="Galería principal"> 
+    <article class="media-card"> 
+        <!-- Reemplaza trayectoria.jpg por el nombre de tu fotografía. -->
+        <img
+          class="media-card__media media-card__image"
+          src="img/hero.png"
+          alt="Foto representativa de sarai-jewels"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number"> SARAI JEWELS</p>
+          <h2 class="media-card__title">JOYERIA<br>ÚNICA</h2>
+          <a class="media-card__link" href="#contacto">Estilo <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+      <!--VIDEO-->
+      <article class="media-card media-cardvideo" data-video-card>
+        <!-- Sustituye el archivo de video por el tuyo. Se recomienda MP4  -->
+        <video
+          class="media-card media-card-video"
+          data-hover-video
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/video.mp4"
+          aria-label="Video de presentación">
+          <source src="img/video.mp4" type="video/mp4">
+          Tu navegador no puede reproducir este video.
+        </video>
+
+
+
+
+        <!-- Capa oscura que permite leer el texto sobre el video -->
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <!-- Texto que aparece sobre el panel -->
+        <div class="media-card__content">
+          <p class="media-card__number"> SARAI JEWELS</p>
+          <h2 class="media-card__title">JOYERIA<br>CON ESTILO</h2>
+          <a class="media-card__link" href="#contacto">Descubrir <span aria-hidden="true">↗</span></a>
+        </div>
+
+
+
+
+        <!-- Control visible en pantallas táctiles y accesible con teclado -->
+        <button class="video-toggle" type="button" data-video-toggle aria-label="Reproducir video" aria-pressed="false">
+          <span class="video-toggle__icon" data-toggle-icon aria-hidden="true">▶</span>
+          <span class="video-toggle__text" data-toggle-text>Reproducir video</span>
+        </button>
+      </article>
+
+      <article class="media-card">
+        <!-- Reemplaza proyectos.jpg por el nombre de tu fotografía. -->
+        <img
+          class="media-card__media media-card__image"
+          src="img/hero2.JPG"
+          alt="Fotografía que representa mis productos de joyeria"
+          loading="lazy">
+
+
+
+
+        <div class="media-card__shade" aria-hidden="true"></div>
+
+
+
+
+        <div class="media-card__content">
+          <p class="media-card__number">03 / PROYECTOS</p>
+          <h2 class="media-card__title">DESCUBRE PIEZAS QUE<br>INSPIRAN</h2>
+          <a class="media-card__link" href="#contacto">Ver productos <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+
+
+        </section>
+    </main>
+
+     <!--=====================SECCION DE FOOTER=====================-->
+  <footer class="footer-saraijewels">
+    <div class="container footer-grid">
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="img/logo.png" alt="Logo de Sarai Jewels" width="50" height="50"/>
+    </div>
+
+
+    <!-- Enlaces -->
+    <div class="footer-links">
+      <div class="footer-col">
+        <h4>PRODUCTOS</h4> 
+        <ul>
+          <li><a href="#noticias">Noticias</a></li> <!--pendiente enlazar con mi catálogo pdf-->
+          <li><a href="#proyectos">MODA</a></li>
+        </ul>
+      </div>
+
+
+      <div class="footer-col">
+        <h4>Sucursales</h4>
+        <ul>
+          <li><a href="https://maps.app.goo.gl/8QJWKk2UtnMo6e3y7" target="_blank" rel="noopener noreferrer">Plaza Satélite</a></li>
+          <li><a href="https://maps.app.goo.gl/8QJWKk2UtnMo6e3y7" target="_blank" rel="noopener noreferrer">Interlomas</a></li>
+        </ul>
+      </div>
+
+
+
+      <div class="footer-col">
+        <h4>Sucursales</h4>
+        <ul>
+          <li><a href="#nosotros">Satélite</a></li>
+          <li><a href="#impacto">Interlomas</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+
+<!-- Redes sociales -->
+  <div class="footer-social">
+    <div class="container social-icons">
+      <a href="https://www.facebook.com/share/1Fj3vRP2YF/?mibextid=wwXIfr"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="https://www.instagram.com/laa._ssaa?avpt=aW54ZzFzaDYzcnJm&utm_source=qr" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://x.com/?lang=es" aria-label="X (Twitter)"><i class="fa-brands fa-x-twitter"></i></a>
+
+      <!-- Derechos de autor -->
+
+      <div class="footer-bottom">
+      <div class="container">&copy; <span id="anio"></span> Sarai Jewels</div>
+    </div>
+     
+    </div>
+  </div>
+
+
+
+  </footer>
+
+<!--Enlace para el estilo de los iconos-->
+
+<script src="https://kit.fontawesome.com/a2b5e6b6a7.js" crossorigin="anonymous"></script>
+
+<!--Enlace externo de js para la pagina web-->
+
+<script src="js/script.js"></script>  
+<body>
