@@ -28,6 +28,7 @@
 
 </head>
 <!--=============== INICIO DEL BODY ===============-->
+
 <!-- ENCABEZADO Y BARRA DDE NAVEGACION-->
   <header class="site-header" id="inicio-Sarahi-jewels">
    <!-- Aqui va el logo de la empresa -->
@@ -43,12 +44,25 @@
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
 
+<!-- ícono carrito de compras -->
+ <div class="header-carry">
+
+  <button class="cart-trigger" id="cart-trigger" type="button" aria-label="Abrir carro de compras">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-trigger__label">Carrito</span>
+          <span class="cart-trigger__count" id="cart-count">0</span>
+        </button>
+
+
+
+
 
     <!-- MODAL para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
       <span class="menu-toggle__line"></span>
       <span class="menu-toggle__line"></span>
     </button>
+</div>
 </div>
 </header>
 
@@ -67,6 +81,11 @@
       <h1 class="intro-title" id="intro-title">BRILLA<br><span>SIEMPRE</span></h1>
       <p class="intro-description">Descubre piezas que inspiran</p>
     </section>
+
+
+    
+
+
 
     <!-- sección del hero: video y las dos imágenes-->
     <!-- Aquí va el video y las dos imágenes-->
@@ -144,25 +163,88 @@
           src="img/hero2.JPG"
           alt="Fotografía que representa mis productos de joyeria"
           loading="lazy">
-
-
-
-
-        <div class="media-card__shade" aria-hidden="true"></div>
-
-
-
-
-        <div class="media-card__content">
-          <p class="media-card__number">03 / PROYECTOS</p>
-          <h2 class="media-card__title">DESCUBRE PIEZAS QUE<br>INSPIRAN</h2>
-          <a class="media-card__link" href="#contacto">Ver productos <span aria-hidden="true">↗</span></a>
-        </div>
       </article>
+        </section>
+
+        <!-- Sección para seleccionar los productos-->
+         
+        <div class="category-bar" role="tablist" aria-label="Categorías de productos">
+        <button class="category-pill is-active" type="button" data-category="todos" role="tab" aria-selected="true">
+          <i class="fa-solid fa-shopping-cart" aria-hidden="true"></i> Todos
+        </button>
+        <button class="category-pill" type="button" data-category="Collares" role="tab" aria-selected="false">
+          <i class="fa-solid fa-gem"></i></i> Collares de todos los estilos
+        </button>
+        <button class="category-pill" type="button" data-category="Aretes" role="tab" aria-selected="false">
+          <i class="fa-solid fa-gem" aria-hidden="true"></i> Aretes
+        </button>
+        <button class="category-pill" type="button" data-category="Pulseras y anillos" role="tab" aria-selected="false">
+          <i class="fa-solid fa-ring" aria-hidden="true"></i> Pulseras y anillos
+        </button>
+      </div>
+
+    <!-- Sección para el carrito de compras-->
+    
+    <div class="saraijewels-grid" id="xxx-grid"></div> 
+
+    <!-- Sección para las promociones, ofertas o noticias-->
+<section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡PROMOCIONES DEL MES!</h2>
+          <p>Descubre todas nuestras ofertas especiales.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn primary" type="submit">Pedir cupón</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+
+
 
 
         </section>
+
+      
+
+
     </main>
+
+    <!--========================IMPORTANTE: CARRO DE COMPRAS========================-->
+
+<div class="cart-saraijewels" id="cart-XXXXX" hidden></div>
+
+
+  <!-- Panel lateral (drawer) del carrito de compras -->
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="cart-saraijewels-header">
+      <h3>Tu Pedido</h3>
+      <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+
+    <div class="cart-saraijewels-body" id="cart-items">
+      <p class="cart-empty">Tu carrito está vacío. Agrega productos desde el menú.</p>
+    </div>
+
+
+    <div class="cart-saraijewels-footer">
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">$0 MXN</strong>
+      </div>
+      <div class="cart-footer-actions">
+        <button class="btn-secondary" id="cart-clear" type="button">Vaciar</button>
+        <button class="btn-primary" id="cart-checkout" type="button">Finalizar pedido</button>
+      </div>
+    </div>
+  </aside>
+
+
 
      <!--=====================SECCION DE FOOTER=====================-->
   <footer class="footer-saraijewels">

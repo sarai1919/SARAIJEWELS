@@ -187,3 +187,78 @@ videoCards.forEach((card) => {
     }
   });
 });
+
+// Catálogo de productos sarai jewels //
+
+const productossaraijewels = [
+    {
+      id: 1,
+      nombre: "Collar Golden Charm",
+      categoria: "collares",
+      imagen:"img/1.jpg",
+      etiqueta: "Collares",
+      descripcion: "Collar dorado con dijes y detalles elegantes, ideal para complementar cualquier outfit.",
+      precio: 250
+    },
+    {
+      id: 2,
+      nombre: "Collar Golden Layers",
+      categoria: "collares",
+      imagen:"img/2.jpg",
+      etiqueta: "Collares",
+      descripcion: "Set de collares dorados en diferentes largos, perfectos para crear un look delicado.",
+      precio: 300
+    },
+    {
+      id: 3,
+      nombre: "Collar Pearl Elegance",
+      categoria: "collares",
+      imagen:"img/3.jpg",
+      etiqueta: "Collares",
+      descripcion: "Collares de perlas con detalles dorados que aportan un toque femenino y sofisticado.",
+      precio: 320
+    },
+    {
+      id: 4,
+      nombre: "CollarGolden Drop",
+      categoria: "collares",
+      imagen:"img/4.jpg",
+      etiqueta: "Collares ",
+      descripcion: "Collar dorado de diseño delicado con pequeños detalles colgantes.",
+      precio: 280
+    },
+    {
+      id: 5,
+      nombre: "Starry Necklace",
+      categoria: "collares",
+      imagen:"img/5.jpg",
+      etiqueta: "Collares",
+      descripcion: "Collar con dije de estrella dorada y detalles de colores que destacan cualquier look.",
+      precio: 330
+    },
+    {
+      id: 6,
+      nombre: "Collar Vintage Charms",
+      categoria: "collares",
+      imagen:"img/6.jpg",
+      etiqueta: "Collares",
+      descripcion: "Collares dorados con dijes de inspiración vintage y diseños únicos.",
+      precio: 300
+    },
+    {
+      id: 7,
+      nombre: "Limonada de Coco",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Refrescante limonada natural cremosa preparada al momento.",
+      precio: 60
+    },
+    {
+      id: 8,
+      nombre: "Malteada de Vainilla",
+      categoria: "bebidas",
+      etiqueta: "Bebidas",
+      descripcion: "Helado artesanal batido con crema chantilly.",
+      precio: 85
+    }
+  ];
